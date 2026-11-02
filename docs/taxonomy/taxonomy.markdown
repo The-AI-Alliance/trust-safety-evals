@@ -26,7 +26,6 @@ However, some sections of a potential global taxonomy have been extensively expl
 * IBM [`unitxt` Catalog](https://www.unitxt.ai/en/latest/catalog/catalog.__dir__.html){:target="unitxt-catalog"} (It also has other kinds of evaluations.)
 * MIT [AI Risk Repository](https://airisk.mit.edu/){:target="mit-ai"}
 * NIST [Risk Management Framework](https://airc.nist.gov/AI_RMF_Knowledge_Base/AI_RMF/Foundational_Information/3-sec-characteristics){:target="nist-rmf"}
-* [ROOST](https://roost.tools/){:target="roost"} (Robust Open Online Safety Tools)
 * Stanford [CRFM HELM](https://crfm.stanford.edu/helm/){:target="helm"}
 * Stanford [MedHELM](https://crfm.stanford.edu/helm/medhelm/latest/){:target="medhelm"} extends CRFM HELM for medical tasks. Its documentation describes a taxonomy with 5 categories, 22 subcategories, and 121 clinical tasks, going beyond exam-based medical question answering to include clinical task framing and healthcare scenarios such as diagnostic decision-making and patient communication. It is evaluation context, not a claim of clinical readiness.
 

@@ -24,7 +24,7 @@ The following industry projects include evaluations for many purposes. They are 
 * [Llama Guard](https://ai.meta.com/research/publications/llama-guard-llm-based-input-output-safeguard-for-human-ai-conversations/){:target="llama-guard"}: Meta's system for safeguarding human-AI conversations.
 * [`lm-evaluation-harness` tasks](https://github.com/EleutherAI/lm-evaluation-harness/tree/main/lm_eval/tasks){:target="lm-eval-tasks"}: a set of evaluations implemented directly on `lm-evaluation-harness`, including examples that use `unitxt`, too. This is perhaps the most widely used library for writing and running evaluations.
 * [MLCommons AILuminate](https://ailuminate.mlcommons.org/){:target="ailuminate"}: The MLCommons benchmark that assesses the safety of text-to-text interactions with a general purpose AI chat model in the English language.
-* [ROOST](https://roost.tools/){:target="roost"} (Robust Open Online Safety Tools)
+* [ROOST](https://roost.tools/){:target="roost"} (Robust Open Online Safety Tools). See in particular their [`awesome-safety-tools`](https://github.com/roostorg/awesome-safety-tools){:target="roost"} repo, a catalog of various safety tools.
 * [`unitxt` catalog](https://www.unitxt.ai/en/latest/catalog/catalog.__dir__.html){:target="unitxt-catalog"}: a set of evaluations implemented using [`unitxt`](https://www.unitxt.ai){:target="unitxt"}.
 
 ## Other Evaluations and Benchmarks of Potential Interest
